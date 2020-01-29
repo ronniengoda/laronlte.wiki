@@ -38,8 +38,9 @@
 # BUTTONS
 ![butons](https://s3.envato.com/files/235447125/preview-14.png)
 **LaRonSocialButton("text","link","type","size");**<br>
+-This function is used to display social buttons for various social media sites as shown in the image above.
 **LaRonSplitButton("btn-type","btn-text","link * name,link * name");**<br>
--This function is used to display a split button. A split button is simply a button but with a drop down like menu of links. You can provide as many links as posible. The format for addming links and titles is: LinkName * Link Kindly note the format and to add another set,simply separate with a comma and continue with format.<br>
+-This function is used to display a split button. A split button is simply a button but with a drop down like a menu of links. You can provide as many links as possible. The format for adding links and titles is: LinkName * Link Kindly note the format and to add another set, simply separate with a comma and continue with the format.<br>
 **LaRonAppButton("btn-name","btn-link","icon");**<br>
 -This function is used to display the application button and it is very straight forward. You only need to provide the button name or title, provide the link and the icon as earlier discussed.<br>
 **LaRonAppButtonBadge("btn-text","btn-icon","link","counter","color");**<br>
